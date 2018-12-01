@@ -4,7 +4,7 @@ Welcome to the twitter-10-years-ago wiki!
 > https://jm6mw143e5.execute-api.ap-northeast-2.amazonaws.com/default/twitterApiFunction
 
 ### 리퀘스트 요청 시 필요 파라미터
-{"keyword": 키워드}
+    {"keyword": 키워드}
 
-###예시
+### 예시
 > https://jm6mw143e5.execute-api.ap-northeast-2.amazonaws.com/default/twitterApiFunction?keyword=cat
